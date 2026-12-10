@@ -582,6 +582,7 @@ main{ position:relative; z-index:1; }
 .opt .glow{ position:absolute; inset:auto auto -40% 50%; transform:translateX(-50%); width:80%; height:70%; background:radial-gradient(circle, var(--accent-soft), transparent 70%); pointer-events:none; }
 .opt .price-top{ padding:34px 34px 26px; }
 .opt .offer-badge{ margin-bottom:16px; }
+.opt .amt s{ display:block; font-family:var(--body); font-size:1.15rem; font-weight:500; color:var(--mut-2); letter-spacing:0; line-height:1; margin-bottom:8px; }
 .opt .tagline{ display:inline-block; margin-bottom:16px; font-size:.74rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); background:rgba(255,255,255,.04); border:1px solid var(--line); padding:6px 14px; border-radius:var(--pill); }
 .opt .lines{ position:relative; padding:24px 34px 4px; }
 .opt .lines h4{ font-size:.78rem; text-transform:uppercase; letter-spacing:.07em; color:var(--mut-2); margin-bottom:8px; }
@@ -653,20 +654,20 @@ main{ position:relative; z-index:1; }
       <article class="opt rec rv d2" aria-labelledby="o1">
         <span class="glow" aria-hidden="true"></span>
         <div class="price-top">
-          <span class="offer-badge">Recommended &middot; save $1,800</span>
+          <span class="offer-badge">Save $2,000</span>
           <div class="name" id="o1">90 days, paid in full</div>
-          <div class="amt">$8,700</div>
+          <div class="amt"><s>$9,000</s>$7,000</div>
           <div class="sub">for your first 90 days &middot; excludes ad spend and GST</div>
-          <span class="save">Works out to $2,900 a month</span>
+          <span class="save">Works out to $2,333 a month</span>
         </div>
         <div class="lines">
           <h4>Your quote</h4>
           <div class="vrow"><span>Onboarding package</span><span><s>$750</s>Included</span></div>
-          <div class="vrow plain"><span>Months 1 to 3 (3 &times; $3,500)</span><span>$10,500</span></div>
-          <div class="vrow"><span>Paid in full saving</span><span class="minus">&minus;$1,800</span></div>
-          <div class="vtotal"><span>Total to start</span><span>$8,700</span></div>
+          <div class="vrow plain"><span>Months 1 to 3 (3 &times; $3,000)</span><span>$9,000</span></div>
+          <div class="vrow"><span>Paid in full saving</span><span class="minus">&minus;$2,000</span></div>
+          <div class="vtotal"><span>Total to start</span><span>$7,000</span></div>
         </div>
-        <p class="terms"><b>Launch price, normally $9,450.</b> Your 90 days start the day your ads go live, not during setup. After that it's <b>$3,500 a month, month to month</b>, or you can recommit.</p>
+        <p class="terms"><b>Launch price, normally $9,000.</b> Your 90 days start the day your ads go live, not during setup. After that it's <b>$3,000 a month, month to month</b>, or you can recommit.</p>
       </article>
 
       <!-- Option 2: Month to month -->
@@ -674,15 +675,15 @@ main{ position:relative; z-index:1; }
         <div class="price-top">
           <span class="tagline">Most flexible</span>
           <div class="name" id="o2">Month to month</div>
-          <div class="amt">$3,500 <small>/ month</small></div>
+          <div class="amt">$3,000 <small>/ month</small></div>
           <div class="sub">onboarding package included &middot; excludes ad spend and GST</div>
         </div>
         <div class="lines">
           <h4>Your quote</h4>
           <div class="vrow"><span>Onboarding package</span><span><s>$750</s>Included</span></div>
-          <div class="vrow plain"><span>First month</span><span>$3,500</span></div>
-          <div class="vrow plain"><span>Your first 90 days</span><span>$10,500</span></div>
-          <div class="vtotal"><span>Total to start</span><span>$3,500</span></div>
+          <div class="vrow plain"><span>First month</span><span>$3,000</span></div>
+          <div class="vrow plain"><span>Your first 90 days</span><span>$9,000</span></div>
+          <div class="vtotal"><span>Total to start</span><span>$3,000</span></div>
         </div>
         <p class="terms"><b>No lock-in.</b> Billed monthly from the day your ads go live.</p>
       </article>
@@ -752,9 +753,9 @@ main{ position:relative; z-index:1; }
       <h2 class="h2 rv d1">Before you pick</h2>
     </div>
     <div class="faqwrap rv d1">
-      <div class="faq"><button aria-expanded="false">Which option should I pick?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>If you can commit to the full 90-day gameplan, paying in full saves you $1,800. If you'd rather keep cash in the business, month to month gets you started for $3,500.</p></div></div>
+      <div class="faq"><button aria-expanded="false">Which option should I pick?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>If you can commit to the full 90-day gameplan, paying in full saves you $2,000. If you'd rather keep cash in the business, month to month gets you started for $3,000.</p></div></div>
       <div class="faq"><button aria-expanded="false">When do my 90 days start?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>The day your ads go live. Your onboarding week isn't counted.</p></div></div>
-      <div class="faq"><button aria-expanded="false">What happens after 90 days?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>You move to $3,500 a month, month to month, or you can recommit for another 90 days.</p></div></div>
+      <div class="faq"><button aria-expanded="false">What happens after 90 days?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>You move to $3,000 a month, month to month, or you can recommit for another 90 days.</p></div></div>
       <div class="faq"><button aria-expanded="false">What's in the onboarding package?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>During your onboarding week, we build your ads, creative and booking system before anything goes live. It's normally $750, and it's included free on both options for partners who sign before 31 January.</p></div></div>
       <div class="faq"><button aria-expanded="false">Is ad spend included in the fee?<span class="sgn" aria-hidden="true"></span></button><div class="ans"><p>No. The fee is what you pay us to bring the work in and book it. Ad spend is separate, goes straight to Facebook and Instagram, and the accounts are always in your name.</p></div></div>
     </div>
